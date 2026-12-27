@@ -1,5 +1,3 @@
-
-import React from "react";
 import { motion } from "motion/react";
 import { SectionHeading } from "../components/ui/SectionHeading";
 import { InfoCard } from "../components/ui/InfoCard";

@@ -1,4 +1,3 @@
-import React from 'react'
 import { FaLinkedin } from 'react-icons/fa'
 import { SiGithub,SiX } from 'react-icons/si'
 import {motion} from 'motion/react'

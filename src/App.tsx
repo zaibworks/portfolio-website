@@ -1,27 +1,10 @@
-
-import {
-  ArrowUpRight,
-  Cat,
-  Bird,
-  Mail,
-  ExternalLink,
-  Menu,
-  X,
-} from "lucide-react";
-
-import favicon from './assets/icons/favicon.svg'
-import { useState,useCallback } from "react";
-import { projects } from "./data/projects";
-import { skills } from "./data/skills";
-import { technologies } from "./data/technologies";
-import { socials } from "./data/socials";
+import { useState} from "react";
 import Navbar from "./components/layout/Navbar";
 import Hero from "./sections/Hero";
 import About from "./sections/About";
 import Skills from "./sections/Skills";
 import Technologies from "./sections/Technologies";
 import Projects from "./sections/Projects";
-import Journey from "./sections/Journey";
 import Contact from "./sections/Contact";
 import Footer from "./components/layout/Footer";
 import HeroAnimation from "./components/animations/HeroAnimation";

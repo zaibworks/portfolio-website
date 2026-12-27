@@ -1,4 +1,3 @@
-import { BoxesLinkedIcon} from "lucide-react";
 import { SiGithub,SiWhatsapp} from "react-icons/si";
 import { FaLinkedinIn } from "react-icons/fa";
 

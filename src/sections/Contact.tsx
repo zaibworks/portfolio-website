@@ -4,7 +4,7 @@ import { socials } from "../data/socials";
 import { SectionHeading } from "../components/ui/SectionHeading";
 import { ArrowUpRight } from "lucide-react";
 import {useForm,ValidationError} from "@formspree/react"
-import { useState } from "react";
+
 
 const Contact = () => {
   const [state, handleSubmit] = useForm("mrpkonwl");

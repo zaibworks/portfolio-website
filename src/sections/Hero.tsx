@@ -1,11 +1,9 @@
-import React from 'react'
+
 import { ArrowUpRight } from 'lucide-react'
 import myPfp from '../assets/images/myPfp.png'
 import {titles} from '../data/title'
 import {motion} from 'motion/react'
 import {Typewriter} from 'react-simple-typewriter'
-import FloatingTechBackground from '../components/animations/FloadtingTechBackground'
-
 
 
 const Hero = () => {

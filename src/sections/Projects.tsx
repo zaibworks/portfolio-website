@@ -1,5 +1,5 @@
 
-import React from "react";
+
 import { motion } from "motion/react";
 import { projects } from "../data/projects";
 import { SectionHeading } from "../components/ui/SectionHeading";
