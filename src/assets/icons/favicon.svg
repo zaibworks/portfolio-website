@@ -1,0 +1,15 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1280" width="1280" height="1280">
+	<style>
+		tspan { white-space:pre } 
+		.t0 { font-size: 24px;fill: #e6a23c;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+		.t1 { font-size: 484px;fill: #e6a23c;font-weight: 400;font-family: "DejaVuSans", "DejaVu Sans" } 
+	</style>
+	<text id="و" style="transform: matrix(-23.649,-23.649,-33.288,33.288,640.225,820.936)">
+		<tspan x="0" y="0" class="t0">و
+</tspan>
+	</text>
+	<text id="ز" style="transform: matrix(1.967,0,0,1.967,517.031,629.659)">
+		<tspan x="0" y="0" class="t1">ز</tspan><tspan  y="0" class="t1">
+</tspan>
+	</text>
+</svg>

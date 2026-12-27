@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Code Pro", monospace;
+  --font-mono: "Source Code Pro", monospace;
+}
+
+body {
+  font-family: "Source Code Pro", monospace;
+  background-color: black;
+}
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+section {
+  scroll-margin-top: 100px;
+}
