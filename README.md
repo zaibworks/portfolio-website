@@ -1,75 +1,93 @@
-# React + TypeScript + Vite
+# Zaib — Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> Building web experiences with a focus on clean interfaces, thoughtful interactions, and solid engineering.
 
-Currently, two official plugins are available:
+A personal developer portfolio showcasing my projects, technical skills, experience, and journey as a developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website:** [link]
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✦ About
 
-## Expanding the ESLint configuration
+Hey, I'm **Mohammad Zaib** — a developer passionate about building modern web applications and exploring what's happening behind the scenes.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+I enjoy working across the frontend and backend, turning ideas into functional products, and continuously improving my engineering skills.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+This portfolio is a little corner of the internet where I showcase what I build and what I'm learning.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## ✦ Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Modern, responsive design
+- Dark interface with neon green accents
+- Smooth animations and interactive elements
+- Dedicated sections for projects, skills, and technologies
+- Contact form integration
+- Social links and resume access
+- Mobile-friendly navigation
 
+## ✦ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | UI development |
+| TypeScript / JavaScript | Application logic |
+| Tailwind CSS | Styling and responsive layouts |
+| Motion | Animations and interactions |
+| Lucide React | Icons |
+| Formspree | Contact form handling |
+
+## ✦ Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate into the project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+cd YOUR_REPOSITORY
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser.
+
+## ✦ Project Structure
+
+```text
+src/
+├── assets/
+├── components/
+├── data/
+├── sections/
+├── App.tsx
+└── main.tsx
+```
+
+*The structure above is illustrative; adjust it to match the actual repository.*
+
+## ✦ Connect
+
+- **Portfolio:** [Website URL]
+- **GitHub:** [@zaibworks](https://github.com/zaibworks)
+
+---
+
+<p align="center">
+  Designed and built with curiosity, consistency, and lots of coffee.
+  <br />
+  <strong>— Zaib</strong>
+</p>
