@@ -9,9 +9,9 @@ const Footer = () => {
           <p>© 2026 Mohammad Zaib</p>
 
           <div className="flex gap-4">
-            <motion.a whileHover={{translateY:-2}} href="#" className="hover:text-[#32ef88]">{<SiGithub size={12}/>}</motion.a>
-            <motion.a whileHover={{translateY:-2}} href="#" className="hover:text-[#32ef88]">{<FaLinkedin size={12}/>}</motion.a>
-            <motion.a whileHover={{translateY:-2}} href="#" className="hover:text-[#32ef88]">{<SiX size={11}/>}</motion.a>
+            <motion.a whileHover={{translateY:-2}} href="https://github.com/zaibworks" className="hover:text-[#32ef88]">{<SiGithub size={12}/>}</motion.a>
+            <motion.a whileHover={{translateY:-2}} href="https://www.linkedin.com/in/m0hammadzaib" className="hover:text-[#32ef88]">{<FaLinkedin size={12}/>}</motion.a>
+            <motion.a whileHover={{translateY:-2}} href="https://x.com/zaibworks" className="hover:text-[#32ef88]">{<SiX size={11}/>}</motion.a>
           </div>
 
           <p>built with &lt;3 and chai</p>
