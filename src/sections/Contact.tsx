@@ -1,5 +1,3 @@
-
-import React from "react";
 import { socials } from "../data/socials";
 import { SectionHeading } from "../components/ui/SectionHeading";
 import { ArrowUpRight } from "lucide-react";
